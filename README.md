@@ -1,6 +1,5 @@
 # 📉 Proyecto 3 - ¿Se va o se queda el cliente?
 
-**Autor:** Iván
 **Proyecto:** Predicción de abandono de clientes (Churn)
 
 ## 📋 ¿Qué hace este proyecto?
@@ -39,3 +38,5 @@ Un cliente con **3 meses, 2 horas a la semana, plan de 18€ y 4 problemas de so
 
 Los clientes que se van son los que llevan poco tiempo, ven poco contenido y tienen muchos problemas con soporte. Si una empresa detecta eso a tiempo, puede ofrecerle un descuento y que no se vaya.
 Nota: El 100% es porque el ejemplo es pequeño, con 300 clientes. En un proyecto real con más datos, el resultado sería un poco más bajo, pero igual de útil.
+---
+Autor: Iván Martín - Científico de Datos
